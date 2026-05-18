@@ -1,0 +1,56 @@
+
+============================================================
+TASK 2 - EXPLORATORY DATA ANALYSIS REPORT
+============================================================
+
+PROJECT OVERVIEW
+------------------------------------------------------------
+This project focuses on Exploratory Data Analysis
+using the Superstore Sales Dataset.
+
+TOOLS USED
+------------------------------------------------------------
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- SQLite
+
+ANALYSIS PERFORMED
+------------------------------------------------------------
+1. Descriptive Statistics
+2. Univariate Analysis
+3. Multivariate Analysis
+4. SQL Business Analysis
+5. KPI Analysis
+
+VISUALIZATIONS GENERATED
+------------------------------------------------------------
+1. Sales Distribution
+2. Profit Distribution
+3. Orders by Region
+4. Sales by Category
+5. Sales vs Profit
+6. Discount vs Profit
+7. Correlation Heatmap
+8. Pairplot
+
+BUSINESS INSIGHTS
+------------------------------------------------------------
+1. Technology category generated high sales.
+2. Discounts negatively affected profits.
+3. Some regions generated strong profits.
+
+KEY PERFORMANCE INDICATORS
+------------------------------------------------------------
+Total Sales       : 2297200.8603000003
+
+Total Profit      : 286397.0217
+
+Total Orders      : 5009
+
+Average Discount  : 0.15620272163297977
+
+============================================================
+PROJECT COMPLETED SUCCESSFULLY
+============================================================
